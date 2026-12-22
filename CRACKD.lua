@@ -26538,11 +26538,11 @@ end)() then
 					v11 = v16.CreateWindow({
 						Title = "NIGHT HUB",
 						SubTitle = "B L O X  F R U I T S",
-						Owner = "Night",
+						Owner = "ayypwm",
 						Version = "Z 1.0",
 						About = "Blox Fruits auto farm",
-						Discord = "discord.gg/VnHnDCTVCE",
-						Website = "nighthub.site",
+						Discord = "ayypwm",
+						Website = "beacon.ai/ayypwm",
 						Language = v10,
 						OnLanguage = function(arg)
 							local language = getgenv().__NightHubBfZ.Flags.Language
